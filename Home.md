@@ -1,2 +1,2 @@
 Welcome to the game wiki!
-https://github.com/unicorn.png
+![My Unicorn]https://github.com/unicorn.png
